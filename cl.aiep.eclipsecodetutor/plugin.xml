@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.4"?>
+<plugin>
+   <!-- Se engancha al "Quick Fix" de Eclipse para los errores de Java -->
+   <extension point="org.eclipse.ui.ide.markerResolution">
+      <markerResolutionGenerator
+            class="cl.aiep.eclipsecodetutor.ExplicadorMarkerResolutionGenerator"
+            markerType="org.eclipse.jdt.core.problem">
+      </markerResolutionGenerator>
+   </extension>
+</plugin>
